@@ -1,0 +1,7 @@
+{
+  "name": "إدارة الإشعارات والإيداعات",
+  "description": "تطبيق إدارة الإشعارات والإيداعات، المصارفة الآلية، ومزامنة البلوتوث والتقارير المالية والصدقة المباركة - إعداد وتطوير د كهلان مجمل",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
